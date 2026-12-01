@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Davun — Game systems and Android engineer</title>
-<meta name="description" content="Davun builds gameplay systems in C/C++ and ships Android apps in Kotlin and TypeScript. Available for contract work.">
+<title>Davun: mobile game engine and Android developer</title>
+<meta name="description" content="Davun builds mobile 3D in C++ (his own engine, OW3D), makes games run fast on cheap Android phones, and ships Android apps in Kotlin and TypeScript. Available for contract work.">
 <style>
   :root {
     --bg: #0c0f0d; --panel: #141916; --line: #232b26; --text: #e9efe9;
@@ -73,7 +73,7 @@
   .layer small { color: var(--muted); }
   .arrow { text-align: center; color: var(--muted); font-size: 12px; margin: -4px 0 6px; }
 
-  .services { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  .services { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
   .service { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 20px; }
   .service h3 { margin: 0 0 8px; font-size: 17px; }
   .service p { margin: 0; color: var(--muted); font-size: 15px; }
@@ -105,11 +105,11 @@
 
   <div class="hero">
     <div class="tag">Available for contract work</div>
-    <h1>I build game systems in C/C++ and ship Android apps people use.</h1>
+    <h1>I build mobile 3D in C++ and ship Android apps people use.</h1>
     <p class="lead">
-      Solo developer. I added a full career mode to a mobile football game that never had one,
-      built the Android platform my community downloads it from, and I'm building my own
-      open world game for mobile on a custom engine.
+      Solo developer. I wrote OW3D, my own open-world engine for mobile, tuned on a budget phone;
+      I added a full career mode to a mobile football game that never had one; and I built and run
+      SynkPr, the Android platform my community downloads it from.
     </p>
     <a class="btn primary" href="mailto:anonu143@gmail.com?subject=Contract%20work">Email me</a>
     <a class="btn ghost" href="https://www.youtube.com/@DavunPes" target="_blank" rel="noopener">Watch the work on YouTube</a>
@@ -118,7 +118,7 @@
       <div class="stat"><b>425,000+</b><span>YouTube views on my builds</span></div>
       <div class="stat"><b>2,000+</b><span>registered users on SynkPr</span></div>
       <div class="stat"><b>6,800+</b><span>tracked downloads since May 2026</span></div>
-      <div class="stat"><b>111</b><span>app versions shipped over the air</span></div>
+      <div class="stat"><b>54,000</b><span>lines in my own C++ engine</span></div>
     </div>
   </div>
 
@@ -166,17 +166,20 @@
         <h3>SynkPr</h3>
         <div class="role">Android platform · Kotlin · TypeScript · Postgres</div>
         <p>
-          A community and distribution app for mobile game mods: a feed, creator profiles, polls,
-          versioned mod releases and a download library. I designed and built every layer.
+          A live community and distribution app for mobile game mods: feed, creator profiles, direct messages,
+          polls, versioned mod releases, paid links and subscriptions, in English, Portuguese and Indonesian.
+          I designed and built every layer, and I run it.
         </p>
         <ul>
-          <li>Kotlin shell that updates its web layer over the air, so most releases need no new APK</li>
+          <li>Kotlin shell with signed over-the-air updates (ECDSA, staged rollout, automatic rollback), plus in-app APK self-updates</li>
           <li>Background service for downloads, uploads and push notifications</li>
           <li>Download manager with progress tracking, file compression and per-user usage metering</li>
           <li>React and TypeScript interface with virtualised lists and an offline cache</li>
-          <li>Postgres backend with custom session auth and a creator application flow</li>
+          <li>Postgres backend with custom session auth, row-level security and card payments with auto-renewing subscriptions</li>
+          <li>Ad-funded downloads, push notifications by category, and translation through an edge AI service with a shared cache</li>
         </ul>
-        <div class="chips"><span>Kotlin</span><span>TypeScript</span><span>React</span><span>Postgres</span><span>OTA updates</span><span>Firebase Messaging</span></div>
+        <div class="chips"><span>Kotlin</span><span>TypeScript</span><span>React</span><span>Postgres</span><span>Cloudflare Workers</span><span>OTA updates</span><span>Firebase Messaging</span><span>Payments</span></div>
+        <p style="margin-top:14px"><a href="https://synkpr.pages.dev" target="_blank" rel="noopener">See SynkPr →</a></p>
       </div>
       <div class="arch">
         <div class="layer"><b>Web layer</b><small>React, TypeScript, Zustand, Tailwind. Shipped as a versioned bundle.</small></div>
@@ -189,7 +192,7 @@
 
     <div class="project">
       <div>
-        <h3>Open world game for mobile</h3>
+        <h3>OW3D: open-world engine for mobile</h3>
         <div class="role">Original game · custom C++ engine · OpenGL ES 3 · in development</div>
         <p>
           My own game on a custom engine, with no Unity or Unreal underneath. It runs on
@@ -201,6 +204,7 @@
           <li>Skinned characters with generated skin, hair and cloth materials</li>
           <li>Physics through Jolt: character controller, ragdolls and vehicles</li>
           <li>In-game GPU benchmark and profiler, memory trackers, and a headless desktop build for repeatable screenshots and shader checks</li>
+          <li>Performance tracked release by release on a Redmi Note 9 Pro, a budget phone</li>
         </ul>
         <div class="chips"><span>C++</span><span>OpenGL ES 3</span><span>GLSL</span><span>Jolt Physics</span><span>Lua</span><span>Android NDK</span></div>
       </div>
@@ -216,6 +220,14 @@
   <section id="services">
     <h2>What you can hire me for</h2>
     <div class="services">
+      <div class="service">
+        <h3>Make it run on cheap phones</h3>
+        <p>Your game stutters on budget Android? I profile it on real devices and fix rendering, memory and load times.</p>
+      </div>
+      <div class="service">
+        <h3>Mobile 3D and engine work</h3>
+        <p>Rendering, shaders, streaming worlds and physics in C++ / OpenGL ES, from prototype to optimised build.</p>
+      </div>
       <div class="service">
         <h3>Gameplay systems</h3>
         <p>Career and progression modes, tournaments, save systems and in-game tooling, in C/C++.</p>
@@ -233,7 +245,7 @@
       <h3>How I work</h3>
       <p>
         I work in short cycles and test on real devices, which is how one person shipped
-        111 app versions and a game engine. You get a fixed scope, a fixed price and working
+        a game engine and a live app with over 100 updates. You get a fixed scope, a fixed price and working
         builds every few days.
       </p>
     </div>
