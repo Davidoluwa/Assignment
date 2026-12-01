@@ -36,34 +36,13 @@ Always offer the **$300 audit first**. It's a small yes that turns into the spri
 
 **How to find targets (the sharp way):** on the Play Store, search for games in your genre with 100K to 5M installs, open **reviews filtered to 1 to 3 stars**, and look for "lag", "laggy", "heats", "crash", "slow", "travando" (pt), "patah-patah" (id). Those studios already know they have the problem. Get the studio's email from the Play Store listing ("Developer contact").
 
-## 2. Freelance profile (Upwork, Contra, Fiverr)
+## 2. Warm intros (free, highest reply rate)
 
-**Title:** Mobile game performance and Android developer (C++, OpenGL ES, Kotlin)
+> Hi {name}, quick one: I've started taking mobile performance and Android work for studios (portfolio: https://davun.pages.dev). If you know anyone whose game lags on budget phones or who needs an Android app built, I'd really appreciate an intro. I pay a 10% thank-you on any job that comes from it.
 
-**Overview:**
-> I make mobile games and apps run fast on the phones most players actually own.
->
-> - Built my own open-world engine for Android in C++ / OpenGL ES 3: shadow maps, a streaming world, instanced and culled rendering, Jolt physics, and an in-game GPU profiler, all tuned on a budget Redmi phone.
-> - Built and run SynkPr, a live Android platform: Kotlin shell with signed over-the-air updates, push notifications, payments and subscriptions, in three languages.
-> - Added a full career mode to a shipped mobile football game with no source code (C/C++, reverse engineering). 425,000+ YouTube views on the builds.
->
-> Fixed scope, fixed price, builds every few days, tested on real devices.
-> Portfolio: https://davun.pages.dev
+Send to: your Brazilian client, other modders and creators you know, YouTube contacts, anyone in game-dev Discords you've talked to.
 
-**Fiverr gig titles:**
-- "I will profile and fix lag in your Android game on low-end phones"
-- "I will build your Android app with Kotlin, push notifications and over-the-air updates"
-- "I will audit your Unity or native Android game's performance and send a fix plan"
-
-## 3. Reply to a job post (Upwork, Discord, Reddit)
-
-> Hi {name}, this is right in my lane. {One sentence restating their problem in your own words.}
->
-> Relevant: I wrote a mobile open-world engine in C++ / OpenGL ES and tuned it on a budget Android phone, and I build and run a live Android app with over-the-air updates and payments. Portfolio: https://davun.pages.dev
->
-> How I'd start: {first concrete step, e.g. "profile the build on a low-end device and send you the top 5 bottlenecks within 3 days"}. Fixed price for that first step: ${X}. Happy to do a short call.
-
-## 4. "For hire" post (r/gameDevClassifieds, game-dev Discords, X with #gamedev)
+## 3. "For hire" post (r/gameDevClassifieds, game-dev Discords, X with #gamedev)
 
 > **[For Hire] Mobile game performance and Android developer: C++, OpenGL ES, Kotlin**
 >
@@ -75,7 +54,7 @@ Always offer the **$300 audit first**. It's a small yes that turns into the spri
 >
 > Portfolio: https://davun.pages.dev · DM or email anonu143@gmail.com
 
-## 5. Sponsor pitch (brands, for the DE 27 audience)
+## 4. Sponsor pitch (brands, for the DE 27 audience)
 
 > **Subject:** Reaching mobile football gamers in Brazil and Indonesia
 >
@@ -93,16 +72,18 @@ Who to send it to: mobile football and sports game publishers, phone accessory a
 
 ## Daily routine (this is what turns into money)
 
-- **10 studio cold messages a day** (section 1), each with one specific observation about their game.
-- **5 job-post replies a day** on Upwork and Contra (section 3).
-- **1 "for hire" post a week** per community (section 4).
-- **3 sponsor emails a day** (section 5).
+- **20 studio emails a day** (section 1), each with one specific observation about their game. I research the targets and put the drafts in your Gmail; you just send.
+- **5 warm intros a day** (section 2) until you've asked everyone you know.
+- **1 "for hire" post a week** per community (section 3). Free to post.
+- **3 sponsor emails a day** (section 4).
 - Reply to every answer within a few hours. **Lead with the $300 audit.**
 
-Realistic math: about 400 to 500 messages in December → 3 to 6% reply rate → 15 to 25 conversations → 4 to 8 paid jobs. A mix of audits, sprints and an app build is how this reaches $5K to $10K.
+No paid platforms: no Upwork, Fiverr or connects. Everything here costs $0.
+
+Realistic math: about 500 studio emails in December → 3 to 6% reply rate → 15 to 30 conversations → 4 to 8 paid jobs. A mix of audits, sprints and an app build is how this reaches $5K to $10K.
 
 ## Rules
 
 - Never claim you hand-wrote something you didn't. You don't have to mention tools; if a client asks directly, say yes and move on to results.
 - Only take work you can deliver now, not after learning it.
-- Get 50% upfront on anything over $300 (Payoneer, Wise, or a USD domiciliary account; Upwork handles it for you).
+- Get 50% upfront on anything over $300 (Payoneer, Wise, or a USD domiciliary account).
